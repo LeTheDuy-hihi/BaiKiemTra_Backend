@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LibraryManagement.Admin/LibraryManagement.Admin.csproj" />
+  <Project Path="LibraryManagement.API/LibraryManagement.API.csproj" />
+</Solution>

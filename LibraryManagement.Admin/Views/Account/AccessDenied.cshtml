@@ -1,0 +1,21 @@
+﻿@page
+@{
+    ViewData["Title"] = "Truy cập bị từ chối";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6 text-center">
+            <div class="alert alert-danger" role="alert">
+                <h1 class="display-1">🚫</h1>
+                <h2>Truy cập bị từ chối</h2>
+                <p class="lead">Bạn không có quyền truy cập trang này.</p>
+                <hr>
+                <p>Vui lòng liên hệ quản trị viên nếu bạn cho rằng đây là lỗi.</p>
+                <a asp-controller="Home" asp-action="Index" class="btn btn-primary">
+                    <i class="bi bi-house"></i> Về trang chủ
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
